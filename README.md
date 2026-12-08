@@ -161,14 +161,14 @@ Through this project, I worked on:
 
 ## Author
 
-**Manish Rai**
+**Anish Yadav**
 
-M.Tech – Artificial Intelligence  
-Delhi Technological University (DTU)
+B.Tech – CSE 
+
 
 Interested in Data Analytics, Artificial Intelligence, Machine Learning, and building data-driven solutions.
 
-- GitHub: https://github.com/rai8896
+- 
 
 
 ---
